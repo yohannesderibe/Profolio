@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-// import { FaGithub, FaLinkedin } from 'react-icons/fa'
-import { FaGithub } from 'react-icons/fa'
+import { FaGithub, FaLinkedin } from 'react-icons/fa'
+// import { FaGithub } from 'react-icons/fa'
 
 import { FiMail, FiDownload, FiCheck, FiAlertCircle } from 'react-icons/fi'
 import { SectionHeading, Reveal } from '@/components/ui/SectionHeading'
@@ -92,7 +92,7 @@ export function Contact() {
                     <FaGithub size={20} />
                   </a>
                 )}
-                {/* {linkedin && (
+               {linkedin && (
                   <a
                     href={linkedin.url}
                     target="_blank"
@@ -102,7 +102,7 @@ export function Contact() {
                   >
                     <FaLinkedin size={20} />
                   </a>
-                )} */}
+                )} *
               </div>
 
               <Button href={CV_URL} variant="secondary" external>

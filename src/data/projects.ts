@@ -6,6 +6,7 @@ import bloodDonationImage from '../../pictures/Blood_Donation_Dashboard.png'
 import yohannesWatchImage from '../../pictures/watch.png'
 import sunChpis from '../../pictures/sun-chpis-1.png'
 import SkyObservatory from '../../pictures/Sky Observatory.png'
+import Compare_react from '../../pictures/compare.png'
 
 const rawProjects: Omit<Project, 'slug'>[] = [
   {
@@ -126,17 +127,17 @@ const rawProjects: Omit<Project, 'slug'>[] = [
       ],
     },
   },
-  // {
-  //   id: 6,
-  //   title: 'Project Six — Replace Title',
-  //   description:
-  //     'Replace with your project description. An e-commerce frontend with product listings and cart interactions.',
-  //   category: 'E-commerce',
-  //   technologies: ['React', 'TypeScript', 'Tailwind CSS'],
-  //   image: '/projects/placeholder-6.svg',
-  //   liveUrl: 'https://replace-with-your-domain.com',
-  //   featured: true,
-  // },
+  {
+    id: 6,
+    title: 'Project Six — SpecBench',
+    description:
+      ' Hardware specification comparison platform built with React and TypeScript. Explore, filter, compare and export specs for networking gear, laptops, EVs, servers and firewalls.',
+    category: 'Web App',
+    technologies: ['React', 'TypeScript', 'Tailwind CSS'],
+    image: Compare_react,
+    liveUrl: 'https://spec-benchcompare.vercel.app/',
+    featured: true,
+  },
   // {
   //   id: 7,
   //   title: 'Project Seven — Replace Title',
