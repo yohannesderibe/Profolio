@@ -102,7 +102,7 @@ export function Contact() {
                   >
                     <FaLinkedin size={20} />
                   </a>
-                )} *
+                )} 
               </div>
 
               <Button href={CV_URL} variant="secondary" external>
