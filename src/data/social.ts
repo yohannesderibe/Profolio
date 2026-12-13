@@ -19,7 +19,7 @@ export const socialLinks: SocialLink[] = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    url: 'https://linkedin.com/in/yourusername',
+    url: 'https://www.linkedin.com/in/yohannes-deribe',
     icon: 'linkedin',
   },
   {

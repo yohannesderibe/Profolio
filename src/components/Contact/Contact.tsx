@@ -51,7 +51,7 @@ export function Contact() {
 
   const email = socialLinks.find((s) => s.icon === 'email')
   const github = socialLinks.find((s) => s.icon === 'github')
-  // const linkedin = socialLinks.find((s) => s.icon === 'linkedin')
+  const linkedin = socialLinks.find((s) => s.icon === 'linkedin')
 
   return (
     <section id="contact" className="relative section-padding">
